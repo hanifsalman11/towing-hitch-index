@@ -547,5 +547,14 @@
     "max_tow": 8500,
     "max_payload": 1750,
     "date": "2026-12-04"
+  },
+  {
+    "vehicle_name": "Ford    By Vin",
+    "slug": "ford-by-vin-towing-payload-hitch-calculator",
+    "title": "Ford    By Vin Towing Capacity, Payload & Hitch Sizing Calculator (2026)",
+    "description": "Calculate exact safe travel trailer weight, 13% tongue weight, payload margin, and Weight Distribution Hitch spring bar rating for the Ford    By Vin.",
+    "max_tow": 8500,
+    "max_payload": 1750,
+    "date": "2026-12-20"
   }
 ]
